@@ -1,0 +1,173 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="DG">
+      <UniqueIdentifier>{513626df-0a58-431a-ab36-75ae6b6a7dd6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="LinearLagrangeBasis.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="TimeMesh.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="Model.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="Boundary.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="LLt.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="NumericalIntegration.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="ElementLAC.cpp">
+      <Filter>DG</Filter>
+    </ClCompile>
+    <ClCompile Include="CoordinatesFunctions.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="FaceLAC.cpp">
+      <Filter>DG</Filter>
+    </ClCompile>
+    <ClCompile Include="DirichletCalculator.cpp">
+      <Filter>DG</Filter>
+    </ClCompile>
+    <ClCompile Include="NodesFunctions.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="NewmanCalculator.cpp">
+      <Filter>DG</Filter>
+    </ClCompile>
+    <ClCompile Include="InteriorCalculator.cpp">
+      <Filter>DG</Filter>
+    </ClCompile>
+    <ClCompile Include="ElementCalculator.cpp">
+      <Filter>DG</Filter>
+    </ClCompile>
+    <ClCompile Include="Solution.cpp">
+      <Filter>DG</Filter>
+    </ClCompile>
+    <ClCompile Include="SLAE.cpp">
+      <Filter>DG</Filter>
+    </ClCompile>
+    <ClCompile Include="Solver.cpp">
+      <Filter>DG</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="LocalCoordinates2D.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="LocalCoordinates3D.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Bases.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="LinearLagrangeBasis.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="TimeMesh.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Boundary.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Coordinates.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="GeometryConstants.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Model.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="MaterialPhase.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Region.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="NonconformInterface.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="LLt.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="NumericalIntegration.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="ElementLAC.h">
+      <Filter>DG</Filter>
+    </ClInclude>
+    <ClInclude Include="CoordinatesFunctions.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="FaceLAC.h">
+      <Filter>DG</Filter>
+    </ClInclude>
+    <ClInclude Include="ArrayFunctions.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="NodesFunctions.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="DirichletCalculator.h">
+      <Filter>DG</Filter>
+    </ClInclude>
+    <ClInclude Include="NewmanCalculator.h">
+      <Filter>DG</Filter>
+    </ClInclude>
+    <ClInclude Include="InteriorCalculator.h">
+      <Filter>DG</Filter>
+    </ClInclude>
+    <ClInclude Include="StefanTask.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="ElementCalculator.h">
+      <Filter>DG</Filter>
+    </ClInclude>
+    <ClInclude Include="Solution.h">
+      <Filter>DG</Filter>
+    </ClInclude>
+    <ClInclude Include="SLAE.h">
+      <Filter>DG</Filter>
+    </ClInclude>
+    <ClInclude Include="Solver.h">
+      <Filter>DG</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="TimeMesh.txt">
+      <Filter>Файлы ресурсов</Filter>
+    </Text>
+    <Text Include="LatentHeat.txt">
+      <Filter>Файлы ресурсов</Filter>
+    </Text>
+    <Text Include="Penalty.txt">
+      <Filter>Файлы ресурсов</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
